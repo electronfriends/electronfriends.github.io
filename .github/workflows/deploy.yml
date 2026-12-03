@@ -76,6 +76,10 @@ jobs:
           mkdir -p dist/api
           cp -r api/* dist/api/
 
+      - name: Verify the Wemp catalog in the Pages bundle
+        if: github.event_name != 'workflow_run' || steps.check_deploy.outputs.should_deploy == 'true'
+        run: node scripts/verify-wemp-catalog.js
+
       - name: Setup Pages
         if: github.event_name != 'workflow_run' || steps.check_deploy.outputs.should_deploy == 'true'
         uses: actions/configure-pages@v6
