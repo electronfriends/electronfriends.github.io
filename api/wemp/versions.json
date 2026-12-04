@@ -59,8 +59,8 @@
     "sha256": "2d2e13c735366d318425c78e4ee2cc8fc648d77faba3ddea2cd516e43885733f"
   },
   "adminer": {
-    "version": "6.3.1",
-    "downloadUrl": "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1.php",
-    "sha256": "a9aed04e4e68c4e46283804a69ee70cad4fbf23203b46470b760868b2fd9bd76"
+    "version": "6.3.2",
+    "downloadUrl": "https://github.com/vrana/adminer/releases/download/v6.3.2/adminer-6.3.2.php",
+    "sha256": "ce483970a327d069b1e07e979b1e5fe201f5ba831a6f133b16edb8e404fc8ee3"
   }
 }
