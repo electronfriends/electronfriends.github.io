@@ -1,8 +1,8 @@
 {
   "nginx": {
-    "version": "1.31.10",
-    "downloadUrl": "https://nginx.org/download/nginx-1.31.10.zip",
-    "sha256": "f1ce5ab677b51bff3f40be1a696b7aa8c959897d8148ed824faee8f0a3a3a22a"
+    "version": "1.31.11",
+    "downloadUrl": "https://nginx.org/download/nginx-1.31.11.zip",
+    "sha256": "1913c83d49159b2624106da6337095d34d835056ce585b91dd3aa76178f16538"
   },
   "mariadb": {
     "version": "13.1.2",
